@@ -1,0 +1,2 @@
+{Date: 2025-11-03 14.11.58 ~|~  User Id: 17  ~|~ Message: Category created successfully with Name: 'Security' by 'e25ce455-f0c5-4a71-bc71-1f09f88a969f'},
+{Date: 2025-11-03 15.27.11 ~|~  User Id: 18  ~|~ Message: Category created successfully with Name: 'Supply Chain' by 'e25ce455-f0c5-4a71-bc71-1f09f88a969f'},

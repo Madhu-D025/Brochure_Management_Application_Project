@@ -1,0 +1,2 @@
+{Date: 2025-10-23 11.11.14 ~|~  User Id: mallesh@gmail.com  ~|~ Message: Exception occurred in Authenticate method for username 'mallesh@gmail.com': The user name or password is incorrect.},
+{Date: 2025-10-23 11.11.14 ~|~  User Id: mallesh@gmail.com  ~|~ Message: Exception occurred in GetToken method for username 'mallesh@gmail.com': The user name or password is incorrect.},

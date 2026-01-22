@@ -1,0 +1,3 @@
+{Date: 2025-10-23 11.30.32 ~|~  User Id: 14  ~|~ Message: Category created successfully with Name: 'string' by 'string'},
+{Date: 2025-10-23 11.35.28 ~|~  User Id: 15  ~|~ Message: Category created successfully with Name: 'Data Engineer' by 'string'},
+{Date: 2025-10-23 11.47.56 ~|~  User Id: 16  ~|~ Message: Category created successfully with Name: 'FSD' by 'e25ce455-f0c5-4a71-bc71-1f09f88a969f'},

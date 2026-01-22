@@ -1,0 +1,8 @@
+{Date: 2025-10-17 11.14.10 ~|~  User Id: 2c89b0df-d13d-4b2e-bdf1-bcf71451a2af  ~|~ Message: User Created Successfully with email shafi@iteos.in},
+{Date: 2025-10-17 11.14.10 ~|~  User Id: 2c89b0df-d13d-4b2e-bdf1-bcf71451a2af  ~|~ Message: User Role 9da1fb2e-4a69-468b-8c84-706e75878052 Assigned Successfully for the user : 2c89b0df-d13d-4b2e-bdf1-bcf71451a2af},
+{Date: 2025-10-17 11.20.16 ~|~  User Id: 0966dd26-9165-4835-a29a-d2e7fecda840  ~|~ Message: User Created Successfully with email mallesh@gmail.com},
+{Date: 2025-10-17 11.20.17 ~|~  User Id: 0966dd26-9165-4835-a29a-d2e7fecda840  ~|~ Message: User Role 0a6fe50e-fae1-4963-8a30-158dbb528151 Assigned Successfully for the user : 0966dd26-9165-4835-a29a-d2e7fecda840},
+{Date: 2025-10-17 11.29.34 ~|~  User Id: 4607d594-e246-437e-b1e4-f00083af3bd7  ~|~ Message: User Created Successfully with email varun.v@iteos.in},
+{Date: 2025-10-17 11.29.34 ~|~  User Id: 4607d594-e246-437e-b1e4-f00083af3bd7  ~|~ Message: User Role 9da1fb2e-4a69-468b-8c84-706e75878052 Assigned Successfully for the user : 4607d594-e246-437e-b1e4-f00083af3bd7},
+{Date: 2025-10-17 11.31.34 ~|~  User Id: 79126902-459a-4654-b39f-53cda7bb0a04  ~|~ Message: User Created Successfully with email gopal.n@iteos.in},
+{Date: 2025-10-17 11.31.34 ~|~  User Id: 79126902-459a-4654-b39f-53cda7bb0a04  ~|~ Message: User Role 9da1fb2e-4a69-468b-8c84-706e75878052 Assigned Successfully for the user : 79126902-459a-4654-b39f-53cda7bb0a04},
