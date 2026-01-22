@@ -1,0 +1,2 @@
+{Date: 2025-10-15 08.40.21 ~|~  User Id: basavaraj@iteos.in  ~|~ Message: UserCreatedMailForUser/SendMail/Exception:- Email configuration or Invoice details not found},
+{Date: 2025-10-15 09.48.53 ~|~  User Id: manju@iteos.in  ~|~ Message: UserCreatedMailForUser/SendMail/Exception:- Email configuration or Invoice details not found},

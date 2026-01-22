@@ -1,0 +1,4 @@
+{Date: 2025-10-17 11.14.11 ~|~  User Id: shafi@iteos.in  ~|~ Message: UserCreatedMailForUser/SendMail/Exception:- Email configuration or Invoice details not found},
+{Date: 2025-10-17 11.20.17 ~|~  User Id: mallesh@gmail.com  ~|~ Message: UserCreatedMailForUser/SendMail/Exception:- Email configuration or Invoice details not found},
+{Date: 2025-10-17 11.29.34 ~|~  User Id: varun.v@iteos.in  ~|~ Message: UserCreatedMailForUser/SendMail/Exception:- Email configuration or Invoice details not found},
+{Date: 2025-10-17 11.31.34 ~|~  User Id: gopal.n@iteos.in  ~|~ Message: UserCreatedMailForUser/SendMail/Exception:- Email configuration or Invoice details not found},

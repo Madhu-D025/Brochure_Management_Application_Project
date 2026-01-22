@@ -1,0 +1,1 @@
+{Date: 2025-10-22 15.26.40 ~|~  User Id: 13  ~|~ Message: Category created successfully with Name: 'AWS CLOUD' by 'e25ce455-f0c5-4a71-bc71-1f09f88a969f'},

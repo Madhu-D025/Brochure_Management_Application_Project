@@ -1,0 +1,4 @@
+{Date: 2025-10-15 08.40.20 ~|~  User Id: 875a9b86-ca94-41a0-9b40-2e07d909ca97  ~|~ Message: User Created Successfully with email basavaraj@iteos.in},
+{Date: 2025-10-15 08.40.20 ~|~  User Id: 875a9b86-ca94-41a0-9b40-2e07d909ca97  ~|~ Message: User Role 9da1fb2e-4a69-468b-8c84-706e75878052 Assigned Successfully for the user : 875a9b86-ca94-41a0-9b40-2e07d909ca97},
+{Date: 2025-10-15 09.48.51 ~|~  User Id: ab1f7575-1098-4134-aefb-6161519a4841  ~|~ Message: User Created Successfully with email manju@iteos.in},
+{Date: 2025-10-15 09.48.51 ~|~  User Id: ab1f7575-1098-4134-aefb-6161519a4841  ~|~ Message: User Role 0a6fe50e-fae1-4963-8a30-158dbb528151 Assigned Successfully for the user : ab1f7575-1098-4134-aefb-6161519a4841},
